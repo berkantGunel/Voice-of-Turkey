@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+venv/
+.env/
+.venv/
+env/
+
+# --- Jupyter checkpoints ---
+.ipynb_checkpoints/
+
+# --- Data files ---
+*.csv
+*.tsv
+*.xlsx
+*.json
+
+# --- OS cache ---
+.DS_Store
+Thumbs.db
+
+# --- Outputs ---
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# --- IDE ---
+.vscode/
+.idea/
